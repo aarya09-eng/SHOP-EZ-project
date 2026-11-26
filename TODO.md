@@ -1,0 +1,32 @@
+# ShopEZ 2.0 — delivery outcomes
+
+- [x] **Browser-local demo shopping mode** — The storefront loads the 25 sample products, demo accounts, cart, stock changes, COD orders, customer order history, and admin operations from browser localStorage by default, without requiring MongoDB. The login page discloses the demo admin credentials and demo authentication limitations. This is for interactive testing only: data is browser/device local and authentication is not secure.
+
+- [ ] **Responsive storefront, discovery and product details**
+  - Build a professional, attractive and modern e-commerce interface with a clean white background, modern typography, consistent spacing, smooth hover effects and responsive mobile/tablet/desktop layouts. Use Primary `#2563EB`, Secondary `#111827`, Background `#F9FAFB`, Accent `#F59E0B`, White `#FFFFFF`.
+  - Homepage includes responsive navigation, ShopEZ logo, search, login/registration, cart icon with item count, shopping hero CTA, featured categories, trending, best-selling and recently-added products, promotion and useful-link footer.
+  - Product listing displays product image, name, price, discounted price where applicable, category and rating; search by name; filter category; sort by price and newest; paginate.
+  - Product details include images, name, description, price, discount, category, stock availability, quantity selector, add-to-cart and related products. Include loading indicators, empty states, errors and success notifications.
+- [ ] **Customer authentication and account security**
+  - Implement registration, login, logout and `/api/auth/me`; validate login/registration inputs; hash passwords with bcryptjs; issue and verify JWTs; persist login securely; protect customer routes; enforce customer/admin roles. Never store plaintext passwords or hardcode credentials.
+  - Admin registration is never public. Provide a secure initial admin creation method that uses environment-provided values and explain it in README.
+- [ ] **MERN API, data models, validation and seed data**
+  - Use React, Vite, React Router DOM, Axios, Context API and vanilla CSS3; Node, Express and REST APIs; MongoDB Atlas and Mongoose; JWT and bcryptjs. Do not use Supabase, Firebase, PHP, MySQL, Next.js, paid APIs, AI APIs, or any alternative backend/database.
+  - Create User model (`name`, `email`, `password`, `phone`, role `customer/admin`, timestamps); Product model (`name`, `description`, `price`, `discountPrice`, `category`, `images`, `stock`, `rating`, timestamps); Order model (`user`, products, shippingAddress, `totalAmount`, `paymentMethod`, `paymentStatus`, `orderStatus`, timestamps). Use required validation, unique email, appropriate types/references, timestamps and useful indexes.
+  - Implement `POST /api/auth/register`, `POST /api/auth/login`, `GET /api/auth/me`; product `GET /api/products`, `GET /api/products/:id`, `POST /api/products`, `PUT /api/products/:id`, `DELETE /api/products/:id`; order `POST /api/orders`, `GET /api/orders/my-orders`, `GET /api/orders/:id`, `GET /api/orders`, `PUT /api/orders/:id/status`; admin `GET /api/admin/dashboard`, `GET /api/admin/users`.
+  - Include centralized error handling, input validation, authentication middleware, backend admin authorization, proper HTTP status codes, consistent JSON responses, secure environment variables and CORS configuration. Never trust prices/totals from frontend; calculate order totals from current DB prices and validate stock on backend.
+  - Include a database seeding script and at least 20 realistic demo products across Electronics, Fashion, Home and Kitchen, Beauty, and Accessories with public image URLs, names, descriptions, prices and stock quantities.
+- [ ] **Cart, COD checkout and customer orders**
+  - Add/remove products, increase/decrease quantity, show subtotal/total/item count, prevent quantities above stock, and persist logged-in customer cart data.
+  - Checkout collects customer name, phone, shipping address, city, state and postal code; shows order summary and total; accepts Cash on Delivery only. Do not integrate online payment gateways.
+  - Customers can place orders, view order history and details, and check status. Support exactly: Pending, Confirmed, Shipped, Delivered, Cancelled.
+- [ ] **Protected admin dashboard and management**
+  - Create a separate professional dashboard with sidebar navigation, overview metrics for total products/customers/orders/sales from placed orders, and recent orders.
+  - Admin can add/edit/delete products, upload product images, set prices/descriptions/categories and update stock; view all orders, customer details and ordered products, update order status and view order history; list registered customers, view customer information and customer order counts.
+  - Admin APIs must be protected by backend authorization, not only frontend route restrictions.
+- [ ] **Project setup, environment docs and run instructions**
+  - Keep frontend and backend separate in the requested folder structure. Include all source files, MongoDB connection, models, APIs, auth/authorization, shopping functionality, admin dashboard, sample seed script and `.env.example`.
+  - README explains prerequisites, installation, environment configuration, MongoDB Atlas setup, seeding sample products, creating the initial admin, running frontend and backend, and testing the app. Do not expose secrets.
+- [ ] **Resilience and verified quality**
+  - Handle empty product lists, invalid login, invalid product IDs, network failures, DB connection failures, out-of-stock products and invalid order requests.
+  - Verify actual registration/login/JWT, protected customer/admin routes, MongoDB product loading, search/filters, cart updates, checkout order creation, order history, admin product CRUD/order status changes and unauthorized admin API denial when runnable. Verify refresh persistence. Do not claim any behavior was tested unless actually tested; inspect imports/dependencies, API URLs, route consistency and env vars, run available checks/builds and fix reproducible failures.

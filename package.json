@@ -1,0 +1,17 @@
+{
+  "name": "shopez2",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"PORT=4000 pnpm --filter @shopez/backend dev\" \"pnpm --filter @shopez/frontend dev\"",
+    "build": "pnpm --filter @shopez/frontend build",
+    "start": "pnpm --filter @shopez/backend start",
+    "seed": "pnpm --filter @shopez/backend seed",
+    "admin:create": "pnpm --filter @shopez/backend admin:create",
+    "test": "pnpm --filter @shopez/backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

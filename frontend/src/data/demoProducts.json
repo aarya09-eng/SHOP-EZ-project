@@ -1,0 +1,327 @@
+[
+  {
+    "_id": "demo-001",
+    "name": "Studio Wireless Headphones",
+    "category": "Electronics",
+    "price": 7999,
+    "discountPrice": 6499,
+    "stock": 28,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Comfort-first over-ear headphones with rich balanced sound, soft cushions and a long-lasting battery for daily listening."
+  },
+  {
+    "_id": "demo-002",
+    "name": "Soundwave Mini Speaker",
+    "category": "Electronics",
+    "price": 4599,
+    "discountPrice": 3799,
+    "stock": 42,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A compact wireless speaker with room-filling audio, simple controls and a travel-ready fabric finish."
+  },
+  {
+    "_id": "demo-003",
+    "name": "Everyday Smart Watch",
+    "category": "Electronics",
+    "price": 6999,
+    "discountPrice": 5799,
+    "stock": 35,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Keep your day in view with a bright display, activity tracking, quick notifications and a comfortable all-day strap."
+  },
+  {
+    "_id": "demo-004",
+    "name": "AirLite Laptop 14",
+    "category": "Electronics",
+    "price": 64999,
+    "discountPrice": 59999,
+    "stock": 12,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A slim everyday laptop for focused work, streaming and study, with a crisp display and a thoughtfully portable build."
+  },
+  {
+    "_id": "demo-005",
+    "name": "Pocket Mirrorless Camera",
+    "category": "Electronics",
+    "price": 42999,
+    "discountPrice": 39999,
+    "stock": 9,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Capture weekend moments with a versatile mirrorless camera body, clear controls and an easy-to-carry design."
+  },
+  {
+    "_id": "demo-006",
+    "name": "Slate 10 Tablet",
+    "category": "Electronics",
+    "price": 22999,
+    "discountPrice": null,
+    "stock": 18,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A lightweight tablet for reading, sketching and screen time, with an expansive display and all-day portability."
+  },
+  {
+    "_id": "demo-007",
+    "name": "Cloudstep Everyday Sneakers",
+    "category": "Fashion",
+    "price": 4999,
+    "discountPrice": 3999,
+    "stock": 56,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Easy-to-style sneakers with a cushioned footbed, breathable upper and supportive fit for busy days."
+  },
+  {
+    "_id": "demo-008",
+    "name": "Cityline Canvas Backpack",
+    "category": "Fashion",
+    "price": 3299,
+    "discountPrice": 2699,
+    "stock": 44,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A clean everyday backpack with practical pockets, padded shoulder straps and space for your daily essentials."
+  },
+  {
+    "_id": "demo-009",
+    "name": "Weekend Cotton Overshirt",
+    "category": "Fashion",
+    "price": 3799,
+    "discountPrice": null,
+    "stock": 31,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A relaxed cotton overshirt with a versatile fit that layers easily over tees from weekdays to weekends."
+  },
+  {
+    "_id": "demo-010",
+    "name": "Soft Knit Lounge Set",
+    "category": "Fashion",
+    "price": 4499,
+    "discountPrice": 3599,
+    "stock": 25,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "An easy soft-knit matching set designed for relaxed days, with a flattering drape and comfortable feel."
+  },
+  {
+    "_id": "demo-011",
+    "name": "Sculpt Table Lamp",
+    "category": "Home and Kitchen",
+    "price": 2899,
+    "discountPrice": 2299,
+    "stock": 38,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A warm, sculptural lamp that brings calm ambient light to a bedside table, reading nook or work surface."
+  },
+  {
+    "_id": "demo-012",
+    "name": "Arc Lounge Chair",
+    "category": "Home and Kitchen",
+    "price": 13999,
+    "discountPrice": null,
+    "stock": 7,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A quietly modern accent chair with a welcoming silhouette, supportive seat and a finish made for everyday living."
+  },
+  {
+    "_id": "demo-013",
+    "name": "Linen Tableware Set",
+    "category": "Home and Kitchen",
+    "price": 2199,
+    "discountPrice": 1799,
+    "stock": 51,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A versatile tabletop set for everyday meals, with understated tones that mix naturally with your existing pieces."
+  },
+  {
+    "_id": "demo-014",
+    "name": "Weekend Pour-Over Kit",
+    "category": "Home and Kitchen",
+    "price": 2499,
+    "discountPrice": 1999,
+    "stock": 21,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A considered pour-over set for slow mornings, with an easy-clean brewer and a generous serving carafe."
+  },
+  {
+    "_id": "demo-015",
+    "name": "Soft Form Cushion Pair",
+    "category": "Home and Kitchen",
+    "price": 1799,
+    "discountPrice": null,
+    "stock": 63,
+    "rating": 4.3,
+    "images": [
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Give a sofa or favorite chair a quick refresh with two plush cushions in a versatile, textured finish."
+  },
+  {
+    "_id": "demo-016",
+    "name": "Daily Dew Skincare Set",
+    "category": "Beauty",
+    "price": 2899,
+    "discountPrice": 2399,
+    "stock": 47,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A simple daily skincare duo created to cleanse gently and leave skin feeling comfortable and refreshed."
+  },
+  {
+    "_id": "demo-017",
+    "name": "Citrus Bloom Eau de Parfum",
+    "category": "Beauty",
+    "price": 3499,
+    "discountPrice": null,
+    "stock": 22,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A bright, easy-to-wear fragrance with sparkling citrus up top and a soft, warm finish for everyday use."
+  },
+  {
+    "_id": "demo-018",
+    "name": "Cloud Touch Hand Cream",
+    "category": "Beauty",
+    "price": 699,
+    "discountPrice": 549,
+    "stock": 86,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A pocket-sized hand cream with a fast-absorbing feel, made for a little care at your desk or on the go."
+  },
+  {
+    "_id": "demo-019",
+    "name": "Minimalist Gold Hoops",
+    "category": "Accessories",
+    "price": 1599,
+    "discountPrice": 1299,
+    "stock": 67,
+    "rating": 4.8,
+    "images": [
+      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Lightweight everyday hoops with a polished finish and an understated profile that pairs with everything."
+  },
+  {
+    "_id": "demo-020",
+    "name": "Classic Tortoise Sunglasses",
+    "category": "Accessories",
+    "price": 2299,
+    "discountPrice": 1899,
+    "stock": 34,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A timeless frame with comfortable temples and an easy-to-wear shape for sunny commutes and holidays."
+  },
+  {
+    "_id": "demo-021",
+    "name": "Field Notes Leather Wallet",
+    "category": "Accessories",
+    "price": 1999,
+    "discountPrice": null,
+    "stock": 41,
+    "rating": 4.4,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A slim everyday wallet that keeps the essentials close with a refined finish and a comfortable pocket profile."
+  },
+  {
+    "_id": "demo-022",
+    "name": "Trailmark Insulated Bottle",
+    "category": "Accessories",
+    "price": 1299,
+    "discountPrice": 999,
+    "stock": 73,
+    "rating": 4.7,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A reusable insulated bottle for commutes and day trips, with a leak-resistant lid and an easy-grip shape."
+  },
+  {
+    "_id": "demo-023",
+    "name": "Everyday Leather Watch",
+    "category": "Accessories",
+    "price": 5499,
+    "discountPrice": 4699,
+    "stock": 19,
+    "rating": 4.6,
+    "images": [
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A clean, versatile watch with a simple dial, comfortable strap and an understated look that works all week."
+  },
+  {
+    "_id": "demo-024",
+    "name": "Soft Carry Crossbody",
+    "category": "Accessories",
+    "price": 2799,
+    "discountPrice": null,
+    "stock": 29,
+    "rating": 4.5,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "A compact crossbody bag with room for daily essentials, an adjustable strap and a versatile soft-structured shape."
+  },
+  {
+    "_id": "demo-025",
+    "name": "Studio Desk Organizer",
+    "category": "Home and Kitchen",
+    "price": 1199,
+    "discountPrice": 899,
+    "stock": 57,
+    "rating": 4.3,
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=82"
+    ],
+    "description": "Tidy your everyday workspace with a compact organizer designed to keep small essentials easy to reach."
+  }
+]
